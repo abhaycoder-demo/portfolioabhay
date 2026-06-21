@@ -1,0 +1,511 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhay Kumar Mishra | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+.hero h1 span{
+    color:#38bdf8;
+}
+
+.hero p{
+    font-size:1.2rem;
+    color:#cbd5e1;
+    margin:20px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:2.5rem;
+    color:#38bdf8;
+}
+
+.about{
+    background:#111827;
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:#1f2937;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.skill:hover{
+    transform:scale(1.05);
+    background:#38bdf8;
+    color:black;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:#1f2937;
+    padding:25px;
+    border-radius:15px;
+}
+
+.contact{
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+    color:#94a3b8;
+}
+
+#typing{
+    color:#38bdf8;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="hero">
+    <h1>Hi, I'm <span>Abhay Kumar Mishra</span></h1>
+    <p>I am a passionate <span id="typing"></span></p>
+    <a href="#contact" class="btn">Contact Me</a>
+</div>
+</header>
+
+<section>
+<h2 class="title">About Me</h2>
+<div class="about">
+<p>
+I am Abhay Kumar Mishra, a CSE student passionate about software development,
+web technologies, and problem-solving. Currently learning Java, DBMS, SQL,
+Git & GitHub while building projects to strengthen my skills.
+</p>
+</div>
+</section>
+
+<section>
+<h2 class="title">Skills</h2>
+
+<div class="skills">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Java</div>
+<div class="skill">DBMS</div>
+<div class="skill">SQL</div>
+<div class="skill">Git</div>
+<div class="skill">GitHub</div>
+</div>
+
+</section>
+
+<section>
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>A responsive portfolio website built using HTML, CSS and JavaScript.</p>
+</div>
+
+<div class="project">
+<h3>Student Database System</h3>
+<p>DBMS and SQL based project for managing student records efficiently.</p>
+</div>
+
+<div class="project">
+<h3>Java Console Applications</h3>
+<p>Collection of Java programs implementing OOP concepts and problem solving.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+<h2 class="title">Contact</h2>
+
+<div class="contact">
+<h3>Email</h3>
+<p>abhay@example.com</p>
+
+<br>
+
+<h3>GitHub</h3>
+<p>github.com/yourusername</p>
+</div>
+</section>
+
+<footer>
+© 2026 Abhay Kumar Mishra | All Rights Reserved
+</footer>
+
+<script>
+const words = [
+"Web Developer",
+"Java Developer",
+"CSE Student",
+"DBMS Learner",
+"Future Software Engineer"
+];
+
+let i = 0;
+let j = 0;
+let current = "";
+let isDeleting = false;
+
+function type(){
+    current = words[i];
+
+    if(!isDeleting){
+        document.getElementById("typing").textContent =
+        current.substring(0,j++);
+    }else{
+        document.getElementById("typing").textContent =
+        current.substring(0,j--);
+    }
+
+    if(j > current.length){
+        isDeleting = true;
+        setTimeout(type,1000);
+        return;
+    }
+
+    if(j < 0){
+        isDeleting = false;
+        i = (i + 1) % words.length;
+    }
+
+    setTimeout(type,isDeleting ? 50 : 100);
+}
+
+type();
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhay Kumar Mishra | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+.hero h1 span{
+    color:#38bdf8;
+}
+
+.hero p{
+    font-size:1.2rem;
+    color:#cbd5e1;
+    margin:20px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:2.5rem;
+    color:#38bdf8;
+}
+
+.about{
+    background:#111827;
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:#1f2937;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.skill:hover{
+    transform:scale(1.05);
+    background:#38bdf8;
+    color:black;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:#1f2937;
+    padding:25px;
+    border-radius:15px;
+}
+
+.contact{
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+    color:#94a3b8;
+}
+
+#typing{
+    color:#38bdf8;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="hero">
+    <h1>Hi, I'm <span>Abhay Kumar Mishra</span></h1>
+    <p>I am a passionate <span id="typing"></span></p>
+    <a href="#contact" class="btn">Contact Me</a>
+</div>
+</header>
+
+<section>
+<h2 class="title">About Me</h2>
+<div class="about">
+<p>
+I am Abhay Kumar Mishra, a CSE student passionate about software development,
+web technologies, and problem-solving. Currently learning Java, DBMS, SQL,
+Git & GitHub while building projects to strengthen my skills.
+</p>
+</div>
+</section>
+
+<section>
+<h2 class="title">Skills</h2>
+
+<div class="skills">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Java</div>
+<div class="skill">DBMS</div>
+<div class="skill">SQL</div>
+<div class="skill">Git</div>
+<div class="skill">GitHub</div>
+</div>
+
+</section>
+
+<section>
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>A responsive portfolio website built using HTML, CSS and JavaScript.</p>
+</div>
+
+<div class="project">
+<h3>Student Database System</h3>
+<p>DBMS and SQL based project for managing student records efficiently.</p>
+</div>
+
+<div class="project">
+<h3>Java Console Applications</h3>
+<p>Collection of Java programs implementing OOP concepts and problem solving.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+<h2 class="title">Contact</h2>
+
+<div class="contact">
+<h3>Email</h3>
+<p>abhay@example.com</p>
+
+<br>
+
+<h3>GitHub</h3>
+<p>github.com/yourusername</p>
+</div>
+</section>
+
+<footer>
+© 2026 Abhay Kumar Mishra | All Rights Reserved
+</footer>
+
+<script>
+const words = [
+"Web Developer",
+"Java Developer",
+"CSE Student",
+"DBMS Learner",
+"Future Software Engineer"
+];
+
+let i = 0;
+let j = 0;
+let current = "";
+let isDeleting = false;
+
+function type(){
+    current = words[i];
+
+    if(!isDeleting){
+        document.getElementById("typing").textContent =
+        current.substring(0,j++);
+    }else{
+        document.getElementById("typing").textContent =
+        current.substring(0,j--);
+    }
+
+    if(j > current.length){
+        isDeleting = true;
+        setTimeout(type,1000);
+        return;
+    }
+
+    if(j < 0){
+        isDeleting = false;
+        i = (i + 1) % words.length;
+    }
+
+    setTimeout(type,isDeleting ? 50 : 100);
+}
+
+type();
+</script>
+
+</body>
+</html>
+
+
+
